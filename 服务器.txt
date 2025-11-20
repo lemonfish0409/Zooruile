@@ -1,2 +1,0 @@
-cd C:\Users\gong\Desktop\Zoorules\test2\frontend
-npx vite preview
